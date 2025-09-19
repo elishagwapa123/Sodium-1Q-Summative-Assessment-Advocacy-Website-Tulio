@@ -1,0 +1,259 @@
+body {
+    background: linear-gradient(#f5CEC7, #f79796, #FFC96B, #FF8244);
+    font-family: 'Times New Roman', Times, serif;
+    padding: 10px; 
+    height: 100%;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+.header {
+    background-color: #e99972;
+    padding: 20px; 
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.header img {
+    width: 70px;
+    height: 70px;
+    margin-right: 20px;
+    border-radius: 10px;
+}
+
+
+.navbar {
+    display: flex;
+    gap: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    align-items: center;
+}
+
+.navactive a {
+    color: whitesmoke;
+    font-size: 15px;
+    text-shadow: 5px 5px 10px rgb(68, 33, 12); 
+    text-align: center;
+}
+.topicactive a {
+    color: whitesmoke;
+    font-size: 15px;
+    text-shadow: 5px 5px 10px rgb(68, 33, 12); 
+    text-align: center;
+}
+
+.aboutactive a {
+    color: whitesmoke;
+    font-size: 15px;
+    text-shadow: 5px 5px 10px rgb(68, 33, 12); 
+    text-align: center;
+}
+
+
+.headline {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.headline p {
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    color: #4a4a4a;
+    margin: 5px 0 0 0;
+    padding: 0;
+    font-style: italic;
+    letter-spacing: 0.5px;
+}
+
+.headline h1{
+    font-family: 'Georgia', serif;
+    font-size: 36px;
+    color: #FF6F61;
+    margin: 0;
+    padding: 0;
+    letter-spacing: 2px;  
+    text-shadow: 2px 2px 4px rgba(255, 111, 97, 0.6);
+}
+
+.title p {
+    font-size: 28px;              
+    color: #FF6F61;               
+    font-family: 'Comic Sans MS', 'Comic Sans', cursive, 'Segoe Print', sans-serif;
+    text-shadow: 1.5px 1.5px 3px rgba(255, 111, 97, 0.5);
+    letter-spacing: 1.5px;
+    padding: 5px 20px;            
+    margin: 20px auto;
+    display: block;
+    width: fit-content;
+    text-align: center;
+    background: linear-gradient(135deg, #FFDDE1 0%, #FFABAB 100%);
+    border-radius: 12px;          
+}
+
+
+.front {
+    display: flex;
+    align-items: center;
+    gap: 40px; 
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.front img {
+    width: 700px;  
+    height: auto;
+    flex-shrink: 0;
+    border-radius: 10px;
+    box-shadow: 15px 10px#d67167;
+}
+
+.front p {
+    max-width: 400px; 
+    background-color: rgb(255, 217, 217);
+    padding: 20px;
+    font-size: 18px;
+    line-height: 1.5;
+    text-align: left;
+    border-radius: 10px;
+    box-shadow: 15px 10px#d67167;
+}
+
+
+.reference {
+    background-color: #f79796;
+    text-align: center;
+    font-style: italic;
+    border-radius: 10px;
+    box-shadow: 15px 10px#d67167;
+    
+}
+
+
+
+.content {
+    margin-top: 30px;
+}
+
+.section1 {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin: 40px 20px;
+}
+
+.section1 img {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 15px 10px#d67167;
+}
+
+.section1 p {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    color: #333;
+    background-color: #ffe4e1;
+    padding: 20px;
+    border-radius: 10px;
+    line-height: 1.6;
+    max-width: 600px;
+    box-shadow: 15px 10px#d67167;
+}
+
+.section2 {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin: 40px 20px;
+}
+
+.section2 img {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 15px 10px#d67167;
+
+}
+
+.section2 p {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    color: #333;
+    background-color: #ffe4e1;
+    padding: 20px;
+    border-radius: 10px;
+    line-height: 1.6;
+    max-width: 600px;
+    box-shadow: 15px 10px#d67167;
+}
+
+.headline2 h1{
+    font-family: 'Georgia', serif;
+    font-size: 36px;
+    color: #FF6F61;
+    margin: 0;
+    padding: 0;
+    letter-spacing: 2px;  
+    text-shadow: 2px 2px 4px rgba(255, 111, 97, 0.6);
+    text-align: center;
+}
+
+.headline2 p {
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    color: #4a4a4a;
+    margin: 5px 0 0 0;
+    padding: 0;
+    font-style: italic;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+.headline3 h1{
+    font-family: 'Georgia', serif;
+    font-size: 36px;
+    color: #FF6F61;
+    margin: 6px;
+    padding: 6px;
+    letter-spacing: 2px;  
+    text-shadow: 2px 2px 4px rgba(255, 111, 97, 0.6);
+    text-align: center;
+}
+
+.headline3 p {
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    color: #4a4a4a;
+    margin: 5px 0 0 0;
+    padding: 6px;
+    font-style: italic;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+.info p {
+    max-width: 1500px; 
+    background-color: rgb(255, 217, 217);
+    padding: 20px;
+    font-size: 18px;
+    line-height: 1.5;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 15px 10px#d67167;
+}
+
+
+
+/* Where I learned to:
+1.) To round Edges of photos.
+ link: https://www.agernic.com/css-tutorial/css-rounded-corners.html?
+
+ 2.) Box Shadows.
+ link: https://www.w3schools.com/css/css3_shadows_box.asp
